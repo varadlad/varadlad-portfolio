@@ -907,6 +907,11 @@ main {
   border-radius: 20px;
 }
 
+/* widths change per screen size; the height follows so photos keep their shape */
+.avatar-box img,
+.testimonials-avatar-box img,
+.modal-avatar-box img { height: auto; }
+
 .info-content .name {
   color: var(--white-2);
   font-size: var(--fs-3);
